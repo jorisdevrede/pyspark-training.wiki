@@ -52,25 +52,20 @@ In this second exercise you will explore the data that you loaded into Spark to 
 
 <br/>
 
-2. View the datatypes of each column in the dataset
-```
-movies_df.printSchema()
-```
+2. View the datatypes of each column in the dataset.
+
+   You can also display the schema that a DataFrame uses for its contents.
 
 <br/>
 
-3. Find the number of rows in the table
-```
-movies_df.count()
-```
+3. Find the number of rows in the DataFrame.
+
 
 <br/>
 
-4. Get the underlying RDD and print the first line
-see: [rdd function](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame.rdd) and [first function](http://spark.apache.org/docs/latest/api/python/pyspark.html#pyspark.RDD.first)
-```
-movies_df.rdd.first()
-```
+4. Get the underlying RDD and print the first line.
+   see: [rdd function](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame.rdd) and [first function](http://spark.apache.org/docs/latest/api/python/pyspark.html#pyspark.RDD.first)
+
 
 <br/>[Solutions to Exercise 2](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-2)<br/><br/>
 
@@ -110,7 +105,7 @@ movies_df = movies_df.withColumn("Release Year", F.col("Release Year").cast('int
 movies_df.filter((F.col("Origin/Ethnicity") == "Bollywood") & (F.col("Release Year") > 1999)).count()
 ```
 
-<br/>[Solutions to Exercise 2](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-2)<br/><br/>
+<br/>[Solutions to Exercise 3](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-3)<br/><br/>
 
 # Exercise 4 - join
 
