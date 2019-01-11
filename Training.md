@@ -1,20 +1,45 @@
 # Preparation
-You can do this Pyspark training using the Databricks Community environment. Perform the following steps to get started.
+You can do the exercises of this Pyspark training using the Databricks Community environment. Take the following steps to get started.
 
-1. Create an account on [Databricks](https://community.cloud.databricks.com)
-2. Upload [dataset](https://www.dropbox.com/s/3b8bieckqxbjewv/wiki_movie_plots_deduped.csv?dl=0)
-3. Create and start a [cluster](https://docs.databricks.com/getting-started/quick-start.html#step-2-create-a-cluster)
-4. Create a [notebook](https://docs.databricks.com/getting-started/quick-start.html#step-3-create-a-notebook)
+<br/>
 
-or go to the [pyspark training share](https://www.dropbox.com/sh/m0sf2hw3d39va1q/AAAWnrdV--Uu67VUaC2vlMkfa?dl=0) to perform the exercises on a virtualbox machine. 
+1. Create an account.
+
+   Go to [https://community.cloud.databricks.com](https://community.cloud.databricks.com) and sign up for a free account. This will give you access to a prepared Spark environment.
+
+<br/>
+
+2. Upload the dataset.
+
+   You can get the dataset for this training [here](https://www.dropbox.com/s/3b8bieckqxbjewv/wiki_movie_plots_deduped.csv?dl=0), or if you have a Kaggle account you can also get it [here](https://www.kaggle.com/jrobischon/wikipedia-movie-plots/home). Upload the `wiki_movie_plots_deduped.csv` file to your Databricks account.
+
+<br/>
+
+3. Create a cluster.
+
+   Create and spin up a cluster in your Databricks account. Instructions can be found [here](https://docs.databricks.com/getting-started/quick-start.html#step-2-create-a-cluster). This cluster is needed to execute the code that you are about to make.
+
+<br/>
+
+4. Create a notebook.
+
+   A notebook is where you can write and organize your code. Look [here](https://docs.databricks.com/getting-started/quick-start.html#step-3-create-a-notebook) for more information.
+
+<br/>
 
 
 # Exercise 1 - load
-1. Load the dataset
-```
-movies_df = spark.read.csv( "/FileStore/tables/wiki_movie_plots_deduped.csv", multiLine=True, header=True, escape='"')
-```
-see: [csv function](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrameReader.csv)
+This training starts with getting the dataset that you uploaded into Spark so you can use it. 
+
+<br/>
+
+1. Load the dataset as a Spark SQL DataFrame.
+
+   Spark can read different file formats using the `spark.read.load('file_name')` function. There are convenience functions for specific formats like `spark.read.parquet('/path/to/parquet_file')` for loading parquet files. See the description of the [DataFrameReader](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrameReader) in the Spark Python API for details on how to read the `wiki_movie_plots_deduped.csv` csv file.
+
+   **HINT** the csv file has a header in the first line, uses multiple lines per record and uses a double quote (`"`) as escape character.
+
+<br/>[Solution to Exercise 1](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions---Exercise-1)<br/><br/>
 
 # Exercise 2 - explore
 
@@ -70,10 +95,12 @@ movies_df = movies_df.withColumn("Release Year", F.col("Release Year").cast('int
 movies_df.filter((F.col("Origin/Ethnicity") == "Bollywood") & (F.col("Release Year") > 1999)).count()
 ```
 
+
 # Exercise 4 - join
 
 join()
 union()
+
 
 # Exercise 5 - aggregate
 1. Find the oldest version of every movie that was remade at least once<br>
@@ -95,9 +122,11 @@ d. now aggregate remakes_df to find the oldest version
 remakes_df.groupBy(F.col("Title")).min("Release Year").show()
 ```
 
+
 # Exercise 6 - edit
 <Hier moet iets komen om de kolom genres om te zetten naar een lijst en deze te exploden zodat je per genre kunt zoeken>
 als je iets tussen <> zet zie het alleen bij edit, misschien interactief de antwoorden erbij gooien?
+
 
 # Exercise 7 - Machine Learning
  
