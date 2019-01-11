@@ -48,14 +48,28 @@ movies_df.rdd.first()
 
 1. find out how many Bollywood movies are created after 1970
  a. Find out how many origins/ethnicities are in the dataset
+```
+movies_df.select(F.col('Origin/Ethnicity')).distinct().count()
+```
  b. View all unique origins/ethnicities in the dataset
+```
+movies_df.select(F.col('Origin/Ethnicity')).distinct().show(24)
+```
  c. Count the number of Bollywood movies in the dataset 
 *** Hint *** Use the functions module from pyspark.sql to filter import pyspark.sql.functions as F
+```
+movies_df.filter(F.col("Origin/Ethnicity") == "Bollywood").count()
+```
  d. Cast the release year column to integer to make it easier to filter on 
 *** Hint *** on the fly casting df = df.withColumn("col_name", F.col("col_name").cast('integer'))
+```
+movies_df = movies_df.withColumn("Release Year", F.col("Release Year").cast('integer'))
+```
  e. Count the number of Bollywood movies in the datadat created after 1970
 *** Hint *** To do multiple selections in one filter action use filter((F.col('col_name') == "value") & (F.col('col_name1') == "value1"))
-
+```
+movies_df.filter((F.col("Origin/Ethnicity") == "Bollywood") & (F.col("Release Year") > 1999)).count()
+```
 
 # Exercise 4 - join
 
