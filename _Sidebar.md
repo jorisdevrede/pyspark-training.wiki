@@ -1,0 +1,1 @@
+[Training](https://github.com/jorisdevrede/pyspark-training/wiki/Training)
