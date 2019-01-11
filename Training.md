@@ -110,6 +110,7 @@ movies_df = movies_df.withColumn("Release Year", F.col("Release Year").cast('int
 movies_df.filter((F.col("Origin/Ethnicity") == "Bollywood") & (F.col("Release Year") > 1999)).count()
 ```
 
+<br/>[Solutions to Exercise 2](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-2)<br/><br/>
 
 # Exercise 4 - join
 
