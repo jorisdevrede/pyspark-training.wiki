@@ -1,12 +1,13 @@
 # Preparation
+You can do this Pyspark training using the Databricks Community environment. Perform the following steps to get started.
 
 1. Create an account on [Databricks](https://community.cloud.databricks.com)
-
 2. Upload [dataset](https://www.dropbox.com/s/3b8bieckqxbjewv/wiki_movie_plots_deduped.csv?dl=0)
+3. Create and start a [cluster](https://docs.databricks.com/getting-started/quick-start.html#step-2-create-a-cluster)
+4. Create a [notebook](https://docs.databricks.com/getting-started/quick-start.html#step-3-create-a-notebook)
 
-3. Create cluster
+or go to the [pyspark training share](https://www.dropbox.com/sh/m0sf2hw3d39va1q/AAAWnrdV--Uu67VUaC2vlMkfa?dl=0) to perform the exercises on a virtualbox machine. 
 
-4. Create notebook
 
 
 # Exercise 1 - load
