@@ -42,30 +42,37 @@ This training starts with getting the dataset that you uploaded into Spark so yo
 <br/>[Solution to Exercise 1](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions---Exercise-1)<br/><br/>
 
 # Exercise 2 - explore
+In this second exercise you will explore the data that you loaded into Spark to get a feel for its contents, using general functions that you can perform on a [DataFrame](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame).  
 
-1. Get a preview of the dataset
+<br/>
 
-see: [Python API](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html)
+1. Get a preview of the dataset.
 
-```
-movies_df.show()
-```
+   You can tell a [DataFrame](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame) to _show_ you its current contents. This function is very valuable and you will use it a lot.
+
+<br/>
 
 2. View the datatypes of each column in the dataset
 ```
 movies_df.printSchema()
 ```
 
+<br/>
+
 3. Find the number of rows in the table
 ```
 movies_df.count()
 ```
+
+<br/>
 
 4. Get the underlying RDD and print the first line
 see: [rdd function](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame.rdd) and [first function](http://spark.apache.org/docs/latest/api/python/pyspark.html#pyspark.RDD.first)
 ```
 movies_df.rdd.first()
 ```
+
+<br/>[Solutions to Exercise 2](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-2)<br/><br/>
 
 
 # Exercise 3 - filter
