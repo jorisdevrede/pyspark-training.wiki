@@ -2,16 +2,69 @@
 
 1. Create an account on [Databricks](https://community.cloud.databricks.com)
 
-2. Load the dataset
+2. Upload [dataset](https://www.dropbox.com/s/3b8bieckqxbjewv/wiki_movie_plots_deduped.csv?dl=0)
+
+3. Create cluster
+
+4. Create notebook
+
+
+# Exercise 1 - load
+1. Load the dataset
 ```
-df = spark.read.csv( "/home/ubuntu/data/wiki_movie_plots_deduped.csv", 
-                     multiLine=True, 
-                     header=True, 
-                     sep=",", 
-                     escape='"')
+movies_df = spark.read.csv( "/FileStore/tables/wiki_movie_plots_deduped.csv", multiLine=True, header=True, escape='"')
 ```
 see: [csv function](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrameReader.csv)
 
+# Exercise 2 - explore
+
+1. Get a preview of the dataset
+
+see: [Python API](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html)
+
+```
+movies_df.show()
+```
+
+2. View the datatypes of each column in the dataset
+```
+movies_df.printSchema()
+```
+
+3. Find the number of rows in the table
+```
+movies_df.count()
+```
+
+4. Get the underlying RDD and print the first line
+see: [rdd function](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame.rdd) and [first function](http://spark.apache.org/docs/latest/api/python/pyspark.html#pyspark.RDD.first)
+```
+movies_df.rdd.first()
+```
 
 
-# Exercise 1
+# Exercise 3 - filter
+
+import pyspark.sql.functions as F
+
+filter()
+
+# Exercise 4 - join
+
+join()
+union()
+
+
+# Exercise 5 - aggregate
+
+from pyspark.sql.functions import col, lit, max as spark_max
+import pyspark.sql.functions as F
+
+groupBy()
+min()
+max()
+avg()
+
+# Exercise 6 - edit
+
+# Exercise 7 - Machine Learning
