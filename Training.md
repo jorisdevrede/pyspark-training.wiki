@@ -64,48 +64,40 @@ In this second exercise you will explore the data that you loaded into Spark to 
 
 <br/>
 
-4. Get the underlying RDD and print the first line.
+4. Preview the first line of the DataFrame.
 
-   see: [rdd function](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame.rdd) and [first function](http://spark.apache.org/docs/latest/api/python/pyspark.html#pyspark.RDD.first)
+   Another way to view the contents of the DataFrame is to get its first row. The DataFrame has a convenience function just for this. Note that this function actually retrieves the contents of the underlying [RDD](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame.rdd).
 
 
 <br/>[Solutions to Exercise 2](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-2)<br/><br/>
 
 
 # Exercise 3 - filter
-In the third exercise you are going to filter the data in the DataFrame to find out how many Bollywood movies are created after 1970. You can do this with the following steps.
+In the third exercise you are going to filter the data in the [DataFrame](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame) to find out how many Bollywood movies are created after 1970. You can do this with the following steps.
 
 <br/>
 
 1. Find out how many origins/ethnicities are in the dataset
-```
-movies_df.select(F.col('Origin/Ethnicity')).distinct().count()
-```
+
+   In the previous exercise you found out which column contains the origins of the movies. You can select just this column from the DataFrame, get its unique values and count these.
+
 <br/>
 
 2. View all unique origins/ethnicities in the dataset
-```
-movies_df.select(F.col('Origin/Ethnicity')).distinct().show(24)
-```
+
 <br/>
 
 3. Count the number of Bollywood movies in the dataset <br>
    **HINT** Use the functions module from pyspark.sql to filter import pyspark.sql.functions as F
-```
-movies_df.filter(F.col("Origin/Ethnicity") == "Bollywood").count()
-```
+
 <br/>
 
 4. Cast the release year column to integer to make it easier to filter on <br>
    **HINT** on the fly casting df = df.withColumn("col_name", F.col("col_name").cast('integer'))
-```
-movies_df = movies_df.withColumn("Release Year", F.col("Release Year").cast('integer'))
-```
+
 5. Count the number of Bollywood movies in the datadat created after 1970<br>
    **HINT** To do multiple selections in one filter action use filter((F.col('col_name') == "value") & (F.col('col_name1') == "value1"))
-```
-movies_df.filter((F.col("Origin/Ethnicity") == "Bollywood") & (F.col("Release Year") > 1999)).count()
-```
+
 
 <br/>[Solutions to Exercise 3](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-3)<br/><br/>
 
