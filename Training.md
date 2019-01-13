@@ -46,24 +46,26 @@ In this second exercise you will explore the data that you loaded into Spark to 
 
 <br/>
 
-1. Get a preview of the dataset.
+1. Display the contents of the DataFrame.
 
-   You can tell a [DataFrame](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame) to _show_ you its current contents. This function is very valuable and you will use it a lot.
-
-<br/>
-
-2. View the datatypes of each column in the dataset.
-
-   You can also display the schema that a DataFrame uses for its contents.
+   You can tell a [DataFrame](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame) to _show_ you its current contents. This function is very valuable and you will use it a lot to see the results of what your are doing. Try the different parameters to see what they do.
 
 <br/>
 
-3. Find the number of rows in the DataFrame.
+2. View the definition of the DataFrame.
 
+   Spark will infer the column names and data types when loading the dataset. You can display the columns, the columns and their data type, or even the full schema. Try these three different functions.
+
+<br/>
+
+3. Find the total number of rows in the DataFrame.
+
+   One of the basic checks that you can perform on your DataFrame when you first load it and after you transformed it is to get the total number of rows or _records_. How many rows does the full dataset contain?
 
 <br/>
 
 4. Get the underlying RDD and print the first line.
+
    see: [rdd function](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame.rdd) and [first function](http://spark.apache.org/docs/latest/api/python/pyspark.html#pyspark.RDD.first)
 
 
