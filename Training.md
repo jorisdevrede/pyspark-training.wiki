@@ -79,27 +79,31 @@ In the third exercise you are going to filter the data in the [DataFrame](http:/
 
 <br/>
 
-1. Find out how many origins/ethnicities are in the dataset
+1. since we are as lazy as spark we don't like to type too much, so let's rename the "origin/ethnicity" column to just "origin"
+
+</br>
+
+2. Find out how many origins/ethnicities are in the dataset
 
    In the previous exercise you found out which column contains the origins of the movies. You can select just this column from the DataFrame, get its unique values and count these.
 
 <br/>
 
-2. View all unique origins/ethnicities in the dataset
+3. View all unique origins/ethnicities in the dataset
 
 <br/>
 
-3. Count the number of Bollywood movies in the dataset <br>
+4. Count the number of Bollywood movies in the dataset <br>
    **HINT** Use the functions module from pyspark.sql to filter import pyspark.sql.functions as F
 
 <br/>
 
-4. Cast the release year column to integer to make it easier to filter on <br>
+5. Cast the release year column to integer to make it easier to filter on <br>
    **HINT** on the fly casting df = df.withColumn("col_name", F.col("col_name").cast('integer'))
 
 <br/>
 
-5. Count the number of Bollywood movies in the datadat created after 1970<br>
+6. Count the number of Bollywood movies in the datadat created after 1970<br>
    **HINT** To do multiple selections in one filter action use filter((F.col('col_name') == "value") & (F.col('col_name1') == "value1"))
 
 <br/>
@@ -174,7 +178,14 @@ Find the oldest version of every movie that was remade at least once
 
 <br/>[Solutions to Exercise 4](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-4)<br/><br/>
 
-# Exercise 6 - edit
+# Exercise 6 - complex types
+Count the number of genres in the dataset
+1. Count the disinct genres in the dataset like you did for the origins in exercise 1
+2. Create a new dataframe genres_df where you split the genre column so that you get a list of strings per row for the genres instead of a single string
+3. Create a new dataframe single_genres_df where you convert the list of genres into separate rows. Note here that the end results will have multiple rows per title if there are multiple genres
+4. Now count the distinct genres in the single_genres_df 
+ 
+
 <details>
 <summary>
 sum
