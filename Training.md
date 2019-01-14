@@ -129,7 +129,7 @@ remakes_df.groupBy(F.col("Title")).min("Release Year").show()
 
 
 # Exercise 6 - edit
-<Hier moet iets komen om de kolom genres om te zetten naar een lijst en deze te exploden zodat je per genre kunt zoeken>
+Hier moet iets komen om de kolom genres om te zetten naar een lijst en deze te exploden zodat je per genre kunt zoeken
 als je iets tussen <> zet zie het alleen bij edit, misschien interactief de antwoorden erbij gooien?
 
 
