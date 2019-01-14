@@ -32,6 +32,7 @@ movies_df.filter((F.col("Origin/Ethnicity") == "Bollywood") & (F.col("Release Ye
 Bonus
 ```
 from pyspark.sql.types import StructField, StructType, StringType, LongType
+
 myMovieSchema = StructType([
   StructField("Release Year", LongType(), True),
   StructField("Title", StringType(), True),
