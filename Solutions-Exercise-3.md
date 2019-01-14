@@ -44,6 +44,8 @@ myMovieSchema = StructType([
   StructField("Plot", StringType(), True)
 ])
 movies_df = spark.read.format("csv").schema(myMovieSchema)\
-                 .option("multiLine", "true").option("escape", '"').option("header", "true")
+                 .option("multiLine", "true")\
+                 .option("escape", '"')\
+                 .option("header", "true")\
                  .load("/FileStore/tables/wiki_movie_plots_deduped.csv")
 ```
