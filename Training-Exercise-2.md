@@ -1,4 +1,4 @@
-# Exercise 2 - explore
+# Explore
 In this second exercise you will explore the data that you loaded into Spark to get a feel for its contents, using general functions that you can perform on a [DataFrame](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame).  
 
 <br/>
