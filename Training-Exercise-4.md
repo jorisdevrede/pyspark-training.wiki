@@ -1,4 +1,4 @@
-# Exercise 4 - join
+# Join
 In this next exercise you are going to join two DataFrames. To this you will first create a new DataFrame from scratch and then join it with the movies DataFrame. The goal is to add a score to at least three of your favorite movies.
 
 <br/>
@@ -23,14 +23,18 @@ In this next exercise you are going to join two DataFrames. To this you will fir
 
 4. Create a DataFrame from your RDD
 
-   Now it's time to create your own DataFrame from the RDD. See [toDF()](https://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame) on how to do this.
+   Now it's time to create your own `scores_df` DataFrame from the RDD. See [toDF()](https://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame) on how to do this.
 
 <br/>
 
 5. Join your score DataFrame with your movies DataFrame.
 
+   The new `scores_df` DataFrame and the initial `movies_df` DataFrame can be joined on their Title.
+
+<br/>
+
 <details>
-<summary>Bonus step (Optional)</summary>
+<summary>Bonus (Optional)</summary>
 
 extra opdracht joinen op titel en jaar vanwege remakes 
 </details>
