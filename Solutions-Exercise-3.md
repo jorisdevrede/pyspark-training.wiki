@@ -45,11 +45,13 @@ Release Year: string (nullable = true)
 myMovieSchema = StructType([
   StructField("Release Year", LongType(), True),
   StructField("Title", StringType(), True),
-  StructField("Title", StringType(), True),
-  StructField("Title", StringType(), True),
-  StructField("Title", StringType(), True),
-  StructField("count", LongType(), False, metadata={"hello":"world"})
+  StructField("Origin/Ethnicity", StringType(), True),
+  StructField("Director", StringType(), True),
+  StructField("Cast", StringType(), True),
+  StructField("Genre", StringType(), True),
+  StructField("Wiki Page", StringType(), True),
+  StructField("Plot", StringType(), True)
 ])
-df = spark.read.format("json").schema(myManualSchema)\
-  .load("/data/flight-data/json/2015-summary.json")
+movies_df = spark.read.format("csv").schema(myMovieSchema)\
+                 .load("/FileStore/tables/wiki_movie_plots_deduped.csv")
 ```
