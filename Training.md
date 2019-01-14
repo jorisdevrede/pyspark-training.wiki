@@ -117,9 +117,6 @@ In this next exercise you are going to join two DataFrames. To this you will fir
 2. Create a list of Rows with title and score
 
    To create a DataFrame by hand, you will first need a list of Row objects. Row objects are the basic elements that make up a DataFrame. The Row object is part of the `pyspark.sql` package.
-```
-score_list = [Row(Title='title 1', score=5), Row(Title='title 2', score=3), Row(Title='title 3', score=4)]
-```
 
 <br/>
 
@@ -127,27 +124,15 @@ score_list = [Row(Title='title 1', score=5), Row(Title='title 2', score=3), Row(
 
    When you have your list of Rows you will first need to create an [RDD](https://spark.apache.org/docs/latest/api/python/pyspark.html#pyspark.RDD) with it as a step up to a DataFrame.
 
-```
-score_rdd = sc.parallelize(score_list)
-```
-
 <br/>
 
 4. Create a DataFrame from your RDD
 
    Now it's time to create your own DataFrame from the RDD. See [toDF()](https://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame) on how to do this.
 
-```
-score_df= score_rdd.toDF()
-```
-
 <br/>
 
 5. Join your score DataFrame with your movies DataFrame.
-
-```
-movies_df.join(score_df, "Title", "left")
-```
 
 <details>
 <summary>Bonus step (Optional)</summary>
@@ -159,25 +144,27 @@ extra opdracht joinen op titel en jaar vanwege remakes
 <br/>[Solutions to Exercise 4](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-4)<br/><br/>
 
 # Exercise 5 - aggregate
-1. Find the oldest version of every movie that was remade at least once<br>
-a. Create a new dataframe called remakes_df that counts the number of appearances of every title in the database
-```
-remakes_df = movies_df.groupBy("Title").count()
-```
-see [grouped data](https://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.GroupedData)<br>
-b. Update the remakes_df by filtering on Titles that appear more than once and select only the titles
-```
-remakes_df = remakes_df.filter(F.col("Title") > 1).select("Title")
-```
-c. update the remakes_df by joining the Release Year column from the movies_df
-```
-remakes_df = remakes_df.join(movies_df.select(F.col("Release Year"), F.col("Title")), "Title", "left")
-```
-d. now aggregate remakes_df to find the oldest version
-```
-remakes_df.groupBy(F.col("Title")).min("Release Year").show()
-```
+Find the oldest version of every movie that was remade at least once
 
+1. Create a new dataframe called remakes_df that counts the number of appearances of every title in the database
+
+   see [grouped data](https://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.GroupedData)
+
+<br/>
+
+2. Update the remakes_df by filtering on Titles that appear more than once and select only the titles
+
+<br/>
+
+3. update the remakes_df by joining the Release Year column from the movies_df
+
+<br/>
+
+4. now aggregate remakes_df to find the oldest version
+
+<br/>
+
+<br/>[Solutions to Exercise 4](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-4)<br/><br/>
 
 # Exercise 6 - edit
 <details>
