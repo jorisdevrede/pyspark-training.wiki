@@ -1,4 +1,4 @@
-# Exercise 5 - aggregate
+# Aggregate
 Find the oldest version of every movie that was remade at least once
 
 1. Create a new dataframe called remakes_df that counts the number of appearances of every title in the database
@@ -19,4 +19,4 @@ Find the oldest version of every movie that was remade at least once
 
 <br/>
 
-<br/>[Solutions to Exercise 4](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-4)<br/><br/>
+<br/>[Solutions to Exercise 5](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-5)<br/><br/>
