@@ -97,9 +97,17 @@ In the third exercise you are going to filter the data in the [DataFrame](http:/
 4. Cast the release year column to integer to make it easier to filter on <br>
    **HINT** on the fly casting df = df.withColumn("col_name", F.col("col_name").cast('integer'))
 
+<br/>
+
 5. Count the number of Bollywood movies in the datadat created after 1970<br>
    **HINT** To do multiple selections in one filter action use filter((F.col('col_name') == "value") & (F.col('col_name1') == "value1"))
 
+<br/>
+
+<details>
+<summary>Bonus</summary>
+It is also possible to create a schema for the DataFrame before importing the data. This way the columns will have the required datatype right away. Create a schema and import the data with that schema.
+</details>
 
 <br/>[Solutions to Exercise 3](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-3)<br/><br/>
 
