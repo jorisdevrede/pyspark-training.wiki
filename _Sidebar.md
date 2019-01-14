@@ -2,4 +2,5 @@
 Solutions<br/>
 &nbsp;&nbsp; [Exercise 1](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions---Exercise-1)<br/>
 &nbsp;&nbsp; [Exercise 2](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-2)<br/>
-&nbsp;&nbsp; [Exercise 3](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-3)
+&nbsp;&nbsp; [Exercise 3](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-3)<br/>
+&nbsp;&nbsp; [Exercise 4](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-4)
