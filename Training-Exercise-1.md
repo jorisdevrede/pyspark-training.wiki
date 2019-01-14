@@ -1,4 +1,4 @@
-# Exercise 1 - load
+# Load
 This training starts with getting the dataset that you uploaded into Spark so you can use it. 
 
 <br/>
