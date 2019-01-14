@@ -102,10 +102,21 @@ In the third exercise you are going to filter the data in the [DataFrame](http:/
 <br/>[Solutions to Exercise 3](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-3)<br/><br/>
 
 # Exercise 4 - join
+1. add a score to at least 3 movies
+a. find the titles of the movies you want to score
+b. create a list of Rows per movie title and score
+score_list = [Row(Title='title 1', score=5), Row(Title='title 2', score=3), Row(Title='title 3', score=4)]
+c. make an rdd of your list
+see [RDD](https://spark.apache.org/docs/latest/api/python/pyspark.html#pyspark.RDD)
+score_rdd = sc.parallelize(score_list)
+d. make a dataframe of your rdd
+see [toDF](https://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame)
+score_df= score_rdd.toDF()
+e. join your dataframe with the original dataframe
+movies_df.join(score_df, "Title", "left")
 
-join()
-union()
-
+extra:
+joinen op titel en jaar vanwege remakes 
 
 # Exercise 5 - aggregate
 1. Find the oldest version of every movie that was remade at least once<br>
