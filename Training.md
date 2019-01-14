@@ -104,21 +104,59 @@ In the third exercise you are going to filter the data in the [DataFrame](http:/
 <br/>[Solutions to Exercise 3](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-3)<br/><br/>
 
 # Exercise 4 - join
-1. add a score to at least 3 movies
-a. find the titles of the movies you want to score
-b. create a list of Rows per movie title and score
-score_list = [Row(Title='title 1', score=5), Row(Title='title 2', score=3), Row(Title='title 3', score=4)]
-c. make an rdd of your list
-see [RDD](https://spark.apache.org/docs/latest/api/python/pyspark.html#pyspark.RDD)
-score_rdd = sc.parallelize(score_list)
-d. make a dataframe of your rdd
-see [toDF](https://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame)
-score_df= score_rdd.toDF()
-e. join your dataframe with the original dataframe
-movies_df.join(score_df, "Title", "left")
+In this next exercise you are going to join two DataFrames. To this you will first create a new DataFrame from scratch and then join it with the movies DataFrame. The goal is to add a score to at least three of your favorite movies.
 
-extra:
-joinen op titel en jaar vanwege remakes 
+<br/>
+
+1. Find the titles of the movies you want to score
+
+   First find the exact titles of the movies that you want to score. You can use any of the functions that you learned in the previous exercises, like `select()`, `show()` and `first()`. You can even use the `like()` function which does the same as the SQL equivalent.
+
+<br/>
+
+2. Create a list of Rows with title and score
+
+   To create a DataFrame by hand, you will first need a list of Row objects. Row objects are the basic elements that make up a DataFrame. The Row object is part of the `pyspark.sql` package.
+```
+score_list = [Row(Title='title 1', score=5), Row(Title='title 2', score=3), Row(Title='title 3', score=4)]
+```
+
+<br/>
+
+3. Create an RDD from your list
+
+   When you have your list of Rows you will first need to create an [RDD](https://spark.apache.org/docs/latest/api/python/pyspark.html#pyspark.RDD) with it as a step up to a DataFrame.
+
+```
+score_rdd = sc.parallelize(score_list)
+```
+
+<br/>
+
+4. Create a DataFrame from your RDD
+
+   Now it's time to create your own DataFrame from the RDD. See [toDF()](https://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame) on how to do this.
+
+```
+score_df= score_rdd.toDF()
+```
+
+<br/>
+
+5. Join your score DataFrame with your movies DataFrame.
+
+```
+movies_df.join(score_df, "Title", "left")
+```
+
+<details>
+<summary>Bonus step (Optional)</summary>
+
+extra opdracht joinen op titel en jaar vanwege remakes 
+</details>
+
+
+<br/>[Solutions to Exercise 4](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-4)<br/><br/>
 
 # Exercise 5 - aggregate
 1. Find the oldest version of every movie that was remade at least once<br>
