@@ -1,4 +1,4 @@
-# Exercise 3 - filter
+# Filter
 In the third exercise you are going to filter the data in the [DataFrame](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame) to find out how many Bollywood movies are created after 1970. You can do this with the following steps.
 
 <br/>
