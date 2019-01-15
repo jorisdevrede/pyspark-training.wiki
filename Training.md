@@ -35,6 +35,6 @@ You can do the exercises of this Pyspark training using the Databricks Community
 ## &nbsp;&nbsp;[Exercise 4](https://github.com/jorisdevrede/pyspark-training/wiki/Training-Exercise-4)
 ## &nbsp;&nbsp;[Exercise 5](https://github.com/jorisdevrede/pyspark-training/wiki/Training-Exercise-5)
 ## &nbsp;&nbsp;[Exercise 6](https://github.com/jorisdevrede/pyspark-training/wiki/Training-Exercise-6)
-## &nbsp;&nbsp;[Exercise 7]
+
 
  
