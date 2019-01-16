@@ -31,9 +31,8 @@ movies_df.filter((F.col("Origin/Ethnicity") == "Bollywood") & (F.col("Release Ye
 
 Bonus
 ```
->>> from pyspark.sql.types import StructField, StructType, StringType, LongType
-
 >>> from pyspark.sql.types import StructField, StructType, StringType, IntegerType
+
 >>> myMovieSchema = StructType([
 ...   StructField("Release Year", IntegerType(), False),
 ...   StructField("Title", StringType(), True),
@@ -44,6 +43,7 @@ Bonus
 ...   StructField("Wiki-page", StringType(), True),
 ...   StructField("Plot", StringType(), True)
 ... ])
+
 >>> movies_df = spark.read.format("csv").option("header", "true").option("multiLine", "true").option("escape", '"').schema(myMovieSchema).load("/FileStore/tables/wiki_movie_plots_deduped.csv")
 
 
