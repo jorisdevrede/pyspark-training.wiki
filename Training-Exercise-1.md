@@ -11,4 +11,6 @@ This training starts with getting the dataset that you uploaded into Spark so yo
 
    **HINT** location where the file is stored in databricks `/FileStore/tables/wiki_movie_plots_deduped.csv`
 
+<!--
 <br/>[Solution to Exercise 1](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions---Exercise-1)<br/><br/>
+-->
