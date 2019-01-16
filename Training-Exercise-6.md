@@ -13,7 +13,7 @@ In this exercise you are going to play with complex types. The `Genre` column is
 
 2. Convert the Genre column to a list.
 
-   The Genre column contains a single string with commas in it `"genre_1, genre_2"`. You will first need to split this into separate entries, creating a list of genres `["genre_1", "genre_2"]` per row. Convert the Genre column into a new DataFrame named `list_df`.
+   The Genre column contains a single string with commas in it `"genre_1, genre_2"`. You will first need to split this into separate entries, creating a list of genres `["genre_1", "genre_2"]` per row. Convert the Genre column into a new DataFrame named `genres_df`.
 
    **HINT** The `pyspark.sql.functions` package has just the function to accomplish this.
 
@@ -21,7 +21,7 @@ In this exercise you are going to play with complex types. The `Genre` column is
 
 3. Convert the list of genres into separate rows.
 
-   The genres are still difficult to count in the list format that you created in step 2. To fix this you can convert a single row with a list of genres into multiple rows with each one genre. Create a new `sep_rows_df` DataFrame that has a separate row for each genre, based on your `list_df` DataFrame. 
+   The genres are still difficult to count in the list format that you created in step 2. To fix this you can convert a single row with a list of genres into multiple rows with each one genre. Create a new `single_genres_df` DataFrame that has a separate row for each genre, based on your `genres_df` DataFrame. 
 
    **HINT** The 'pyspark.sql.functions' package has a special function for this too. 
 
@@ -29,14 +29,14 @@ In this exercise you are going to play with complex types. The `Genre` column is
 
 4. Count the genres again.
 
-   When you count the distinct genres again in your `sep_rows_df` DataFrame you will see that the total number of genres is much less than it was in step 1.
+   When you count the distinct genres again in your `single_genres_df` DataFrame you will see that the total number of genres is much less than it was in step 1.
 
 <br/>
 
 <details>
 <summary>Bonus (Optional)</summary>
 <br/>
-After splitting the Genre column on comma's you still get a large amount of genres. When you look at the genres in the sep_rows_df DataFrame using the show() function, you will see why this is. Can you split the current values further to get an even better result?
+After splitting the Genre column on comma's you still get a large amount of genres. When you look at the genres in the single_genres_df DataFrame using the show() function, you will see why this is. Can you split the current values further to get an even better result?
 </details>
 
 <br/>
