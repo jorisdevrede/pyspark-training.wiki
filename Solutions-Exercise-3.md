@@ -31,21 +31,20 @@ movies_df.filter((F.col("Origin/Ethnicity") == "Bollywood") & (F.col("Release Ye
 
 Bonus
 ```
-from pyspark.sql.types import StructField, StructType, StringType, LongType
+>>> from pyspark.sql.types import StructField, StructType, StringType, LongType
 
-myMovieSchema = StructType([
-  StructField("Release Year", LongType(), True),
-  StructField("Title", StringType(), True),
-  StructField("Origin/Ethnicity", StringType(), True),
-  StructField("Director", StringType(), True),
-  StructField("Cast", StringType(), True),
-  StructField("Genre", StringType(), True),
-  StructField("Wiki Page", StringType(), True),
-  StructField("Plot", StringType(), True)
-])
-movies_df = spark.read.format("csv").schema(myMovieSchema)\
-                 .option("multiLine", "true")\
-                 .option("escape", '"')\
-                 .option("header", "true")\
-                 .load("/FileStore/tables/wiki_movie_plots_deduped.csv")
+>>> from pyspark.sql.types import StructField, StructType, StringType, IntegerType
+>>> myMovieSchema = StructType([
+...   StructField("Release Year", IntegerType(), False),
+...   StructField("Title", StringType(), True),
+...   StructField("Origin", StringType(), True),
+...   StructField("Director", StringType(), True),
+...   StructField("Cast", StringType(), True),
+...   StructField("Genre", StringType(), True),
+...   StructField("Wiki-page", StringType(), True),
+...   StructField("Plot", StringType(), True)
+... ])
+>>> movies_df = spark.read.format("csv").option("header", "true").option("multiLine", "true").option("escape", '"').schema(myMovieSchema).load("/FileStore/tables/wiki_movie_plots_deduped.csv")
+
+
 ```
