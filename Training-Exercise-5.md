@@ -17,11 +17,16 @@ In this exercise you are going to give aggregations a try. Using aggregations yo
 
 <br/>
 
-3. update the remakes_df by joining the Release Year column from the movies_df
+3. Add the Release Year to remakes_df.
+
+   To supplement the titles of the movies with the release year you can join the remakes_df with the Title and Release Year columns of movies_df using a left join on remakes_df. You can replace the remakes_df with this new combined data.
 
 <br/>
 
-4. now aggregate remakes_df to find the oldest version
+4. Aggregate remakes_df to find the oldest release.
+
+   This remake_df with Title and Release Year can be grouped by title to find the oldest release of each movie.
+
 
 <br/>
 
