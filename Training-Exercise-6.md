@@ -23,7 +23,7 @@ In this exercise you are going to play with complex types. The `Genre` column is
 
    The genres are still difficult to count in the list format that you created in step 2. To fix this you can convert a single row with a list of genres into multiple rows with each one genre. Create a new `single_genres_df` DataFrame that has a separate row for each genre, based on your `genres_df` DataFrame. 
 
-   **HINT** The 'pyspark.sql.functions' package has a special function for this too. 
+   **HINT** The `pyspark.sql.functions` package has a special function for this too. 
 
 <br/>
 
