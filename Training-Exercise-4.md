@@ -39,5 +39,6 @@ In this next exercise you are going to join two DataFrames. To this you will fir
 extra opdracht joinen op titel en jaar vanwege remakes 
 </details>
 
-
+<!--
 <br/>[Solutions to Exercise 4](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-4)<br/><br/>
+-->
