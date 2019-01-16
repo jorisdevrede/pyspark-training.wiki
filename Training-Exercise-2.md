@@ -31,5 +31,6 @@ In this second exercise you will explore the data that you loaded into Spark to 
 
    Another way to view the contents of the DataFrame is to get its first row. The DataFrame has a convenience function just for this. Note that this function actually retrieves the contents of the underlying [RDD](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame.rdd).
 
-
+<!--
 <br/>[Solutions to Exercise 2](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-2)<br/><br/>
+-->
