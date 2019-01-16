@@ -28,6 +28,11 @@ root
 ```
 <br/>
 
+3. Rename the plot column
+```
+>>> movies_df = movies_df.withColumnRenamed('Plot\r', 'Plot')
+```
+</br>
 3. Find the number of rows in the DataFrame.
 ```
 >>> df.count()
