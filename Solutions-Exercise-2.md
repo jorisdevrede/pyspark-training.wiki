@@ -33,14 +33,15 @@ root
 >>> movies_df = movies_df.withColumnRenamed('Plot\r', 'Plot')
 ```
 </br>
-3. Find the number of rows in the DataFrame.
+
+4. Find the number of rows in the DataFrame.
 ```
 >>> df.count()
 34886
 ```
 <br/>
 
-4. Get the underlying RDD and print the first line.
+5. Get the underlying RDD and print the first line.
 ```
 >>> movies_df.first()
 
