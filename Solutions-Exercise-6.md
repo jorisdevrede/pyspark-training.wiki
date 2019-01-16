@@ -17,3 +17,9 @@
 >>> single_genres_df = genres_df.withColumn("Genre", F.explode('Genre'))
 ```
 
+<br/>
+4. Now count the distinct genres in the single_genres_df
+```
+single_genres_df.select('Genre').distinct().count()
+```
+
