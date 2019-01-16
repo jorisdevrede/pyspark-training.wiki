@@ -23,9 +23,9 @@ In this exercise you are going to give aggregations a try. Using aggregations yo
 
 <br/>
 
-4. Aggregate remakes_df to find the oldest release.
+4. Aggregate remakes_df to find the oldest releases.
 
-   This remake_df with Title and Release Year can be grouped by title to find the oldest release of each movie.
+   This remake_df DataFrame with Title and Release Year can be grouped by title to find the oldest release of each movie.
 
 
 <br/>
