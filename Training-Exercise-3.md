@@ -27,7 +27,7 @@ In the third exercise you are going to filter the data in the [DataFrame](http:/
 
 <br/>
 
-6. Count the number of Bollywood movies in the datadat created after 1970<br>
+6. Count the number of Bollywood movies in the dataset created after 1970<br>
    **HINT** To do multiple selections in one filter action use filter((F.col('col_name') == "value") & (F.col('col_name1') == "value1"))
 
 <br/>
