@@ -37,4 +37,6 @@ In the third exercise you are going to filter the data in the [DataFrame](http:/
 It is also possible to create a schema for the DataFrame before importing the data. This way the columns will have the required datatype right away. Create a schema and import the data with that schema.
 </details>
 
+<!--
 <br/>[Solutions to Exercise 3](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-3)<br/><br/>
+-->
