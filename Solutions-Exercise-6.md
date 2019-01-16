@@ -14,6 +14,6 @@
 
 3. Create a new dataframe single_genres_df where you convert the list of genres into separate rows.
 ```
-single_genres_df = genres_df.withColumn("Genre", F.explode('Genre'))
+>>> single_genres_df = genres_df.withColumn("Genre", F.explode('Genre'))
 ```
 
