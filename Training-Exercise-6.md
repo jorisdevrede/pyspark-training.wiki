@@ -1,5 +1,13 @@
 # Complex Types
-Count the number of genres in the dataset
+In this exercise you are going to play with complex types. The `Genre` column is a complex type and you will need to reformat it to count the number of genres in the dataset.
+
+<br/>
+
+1. Count the genres.
+
+   Count the distinct genres in the dataset, just like you did for the origins in [Exercise 3](https://github.com/jorisdevrede/pyspark-training/wiki/Training-Exercise-3).
+
+   Note the high number of genres. If you select the `Genre` column and show its contents, you will see that the values are comma separated entries in themselves.
 
 <br/>
 
