@@ -1,5 +1,5 @@
 # Explore
-In this second exercise you will explore the data that you loaded into Spark to get a feel for its contents, using general functions that you can perform on a [DataFrame](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame).  
+In this second exercise you will explore the data that you loaded into Spark to get a feel for its contents, using general functions that you can perform on the `movies_df` [DataFrame](http://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame).  
 
 <br/>
 
@@ -17,7 +17,8 @@ In this second exercise you will explore the data that you loaded into Spark to 
 
 3. Rename the plot column
 
-   As you might have noticed, the name of the last column is 'Plot\r', not all functions display this name properly, so let's rename this column to 'Plot'
+   As you might have noticed, the name of the last column is 'Plot\r', not all functions display this name properly, so let's rename this column to 'Plot'. Write your new DataFrame to the same `movies_df` variable.
+
 
 <br/>
 
