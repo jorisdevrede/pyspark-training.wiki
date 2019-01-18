@@ -25,7 +25,7 @@ In the third exercise you are going to filter the data in the [DataFrame](http:/
 
    One of the origins is Bollywood. Filter the DataFrame to just these Bollywood movies and count how many there are.
 
-   **HINT** Use the functions module from pyspark.sql to filter using `import pyspark.sql.functions as F`
+   **HINT** Use the functions module from pyspark.sql to filter using <br/>`import pyspark.sql.functions as F`
 
 <br/>
 
