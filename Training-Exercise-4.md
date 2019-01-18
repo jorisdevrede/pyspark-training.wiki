@@ -23,13 +23,13 @@ In this next exercise you are going to join two DataFrames. To this you will fir
 
 4. Create a DataFrame from your RDD
 
-   Now it's time to create your own `scores_df` DataFrame from the RDD. See [toDF()](https://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame) on how to do this.
+   Now it's time to create your own `score_df` DataFrame from the RDD. See [toDF()](https://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.DataFrame) on how to do this.
 
 <br/>
 
 5. Join your score DataFrame with your movies DataFrame.
 
-   The new `scores_df` DataFrame and the initial `movies_df` DataFrame can be joined on their Title. Create a left join on the `scores_df` DataFrame, adding all relevant information to your scored movies. 
+   The new `score_df` DataFrame and the initial `movies_df` DataFrame can be joined on their Title. Create a left join on the `score_df` DataFrame, adding all relevant information to your scored movies. 
 
 <br/>
 
@@ -38,7 +38,7 @@ In this next exercise you are going to join two DataFrames. To this you will fir
 
 <br/>
 
-You joined your scores on only on Title, but what if you want to score a Title of a particular Release Year? Go through the steps of this exercise again, only this time, create a scores_df with a Title, Release Year and Score column. When you have created the new scores_df you can join it with the movies_df on both Title and Release Year. 
+You joined your scores on only on Title, but what if you want to score a Title of a particular Release Year? Go through the steps of this exercise again, only this time, create a score_df with a Title, Release Year and Score column. When you have created the new scores_df you can join it with the movies_df on both Title and Release Year. 
 
 </details>
 
