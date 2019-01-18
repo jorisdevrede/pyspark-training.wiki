@@ -29,14 +29,17 @@ In this next exercise you are going to join two DataFrames. To this you will fir
 
 5. Join your score DataFrame with your movies DataFrame.
 
-   The new `scores_df` DataFrame and the initial `movies_df` DataFrame can be joined on their Title.
+   The new `scores_df` DataFrame and the initial `movies_df` DataFrame can be joined on their Title. Create a left join on the `scores_df` DataFrame, adding all relevant information to your scored movies. 
 
 <br/>
 
 <details>
 <summary>Bonus (Optional)</summary>
 
-extra opdracht joinen op titel en jaar vanwege remakes 
+<br/>
+
+You joined your scores on only on Title, but what if you want to score a Title of a particular Release Year? Go through the steps of this exercise again, only this time, create a scores_df with a Title, Release Year and Score column. When you have created the new scores_df you can join it with the movies_df on both Title and Release Year. 
+
 </details>
 
 <!--
