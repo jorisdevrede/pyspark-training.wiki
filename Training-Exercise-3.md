@@ -46,7 +46,7 @@ In the third exercise you are going to filter the data in the [DataFrame](http:/
 <br/>
 
 <details>
-<summary>Bonus</summary>
+<summary>Bonus (Optional)</summary>
 
 <br/>
 
