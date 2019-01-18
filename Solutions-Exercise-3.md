@@ -18,7 +18,7 @@ movies_df.select(F.col('Origin')).distinct().show(24)
 
 4. 
 ```
-movies_df.filter(F.col("Origin/Ethnicity") == "Bollywood").count()
+movies_df.filter(F.col("Origin") == "Bollywood").count()
 ```
 <br/>
 
