@@ -24,10 +24,14 @@ score_df= score_rdd.toDF()
 
 5. 
 ```
-movies_df.join(score_df, "Title", "left")
+joined_df = movies_df.join(score_df, "Title", "left")
+joined_df.show()
 ```
 
 <br/>
 
-bonus
+Bonus
+```
+movies_df.join(score_df, ["Title", "Release Year"]).show()
+```
 
