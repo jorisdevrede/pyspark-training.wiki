@@ -27,6 +27,9 @@ You can do the exercises of this Pyspark training using the Databricks Community
 
 <br/>
 
+Alternatively you can [run PySpark shell inside a prepared virtual](https://github.com/jorisdevrede/pyspark-training/wiki/Preparation---Virtual) on your machine.
+
+
 # Exercises
 
 ## &nbsp;&nbsp;[Exercise 1](https://github.com/jorisdevrede/pyspark-training/wiki/Training-Exercise-1)
