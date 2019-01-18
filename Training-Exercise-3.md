@@ -7,7 +7,7 @@ In the third exercise you are going to filter the data in the [DataFrame](http:/
 
    Since we are as lazy as Spark we don't want to type more than necessary, so let's rename the 'Origin/Ethnicity' column in de `movies_df` DataFrame to just 'Origin'. You can use the same function for this as you did with the 'Plot' column in [Exercise 2](https://github.com/jorisdevrede/pyspark-training/wiki/Training-Exercise-2).
 
-</br>
+<br/>
 
 2. Count the Origins in the DataFrame.
 
