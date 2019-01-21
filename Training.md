@@ -17,13 +17,13 @@ You can do the exercises of this Pyspark training using the Databricks Community
 
 3. Create a cluster.
 
-   Create and spin up a cluster in your Databricks account. Instructions can be found [here](https://docs.databricks.com/getting-started/quick-start.html#step-2-create-a-cluster). This cluster is needed to execute the code that you are about to make.
+   Create and spin up a cluster in your Databricks account. Instructions can be found [here](https://docs.databricks.com/getting-started/quick-start.html#step-2-create-a-cluster). This cluster is needed to execute the code that you are about to make. Give the cluster a name you like and use the default values
 
 <br/>
 
 4. Create a notebook.
 
-   A notebook is where you can write and organize your code. Look [here](https://docs.databricks.com/getting-started/quick-start.html#step-3-create-a-notebook) for more information.
+   A notebook is where you can write and organize your code. Look [here](https://docs.databricks.com/getting-started/quick-start.html#step-3-create-a-notebook) for more information. Name the notebook and use the default values
 
 <br/>
 
