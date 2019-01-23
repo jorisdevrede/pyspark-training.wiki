@@ -42,6 +42,6 @@ You joined your scores on only on Title, but what if you want to score a Title o
 
 </details>
 
-<!--
+<br/>
+
 <br/>[Solutions to Exercise 4](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-4)<br/><br/>
--->
