@@ -30,6 +30,5 @@ In this exercise you are going to give aggregations a try. Using aggregations yo
 
 <br/>
 
-<!--
+
 <br/>[Solutions to Exercise 5](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-5)<br/><br/>
--->
