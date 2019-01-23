@@ -5,7 +5,7 @@ You can do the exercises of this Pyspark training using the Databricks Community
 
 1. Create an account.
 
-   Go to [https://community.cloud.databricks.com](https://community.cloud.databricks.com) and sign up for a free account. This will give you access to a prepared Spark environment.
+   Go to [https://community.cloud.databricks.com](https://community.cloud.databricks.com) and sign up for a community account. This will give you access to a prepared Spark environment. (Note that you can also opt for the 14-day free account, but this requires your billing details to get started. The community edition is hassle free.)
 
 <br/>
 
@@ -29,6 +29,7 @@ You can do the exercises of this Pyspark training using the Databricks Community
 
 Alternatively you can [run PySpark shell inside a prepared virtual](https://github.com/jorisdevrede/pyspark-training/wiki/Preparation---Virtual) on your machine.
 
+<br/>
 
 # Exercises
 
