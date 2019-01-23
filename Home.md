@@ -13,4 +13,10 @@ Go to the [Training](https://github.com/jorisdevrede/pyspark-training/wiki/Train
 
 The training page and the exercise pages can also be found in the navigator on the right. Links to the solutions can be found at the bottom of each exercise page.
 
+Have fun!
+
+<br/>
+<br/>
+
+![logo](https://github.com/jorisdevrede/pyspark-training/blob/master/resources/images/jp-logo-s.png)
 
