@@ -41,6 +41,5 @@ After splitting the Genre column on comma's you still get a large amount of genr
 
 <br/>
 
-<!--
+
 <br/>[Solutions to Exercise 6](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-6)<br/><br/>
--->
