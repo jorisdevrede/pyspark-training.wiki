@@ -56,6 +56,6 @@ It is also possible to create a schema and use this to load the data into your D
 
 </details>
 
-<!--
+<br/>
+
 <br/>[Solutions to Exercise 3](https://github.com/jorisdevrede/pyspark-training/wiki/Solutions-Exercise-3)<br/><br/>
--->
