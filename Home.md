@@ -9,6 +9,8 @@ Welcome to this Pyspark SQL Training! Here are a number of practical exercises t
 <br/>
 
 ### Start the Training
-Go to the [Training](https://github.com/jorisdevrede/pyspark-training/wiki/Training) page to get started. You can also find this page in the outline on the right.
+Go to the [Training](https://github.com/jorisdevrede/pyspark-training/wiki/Training) page to get started. It has all the details to get you set up and links you to the individual exercises. Each exercise builds on the previous one, so it helps to go through them in order.
+
+The training page and the exercise pages can also be found in the navigator on the right. Links to the solutions can be found at the bottom of each exercise page.
 
 
