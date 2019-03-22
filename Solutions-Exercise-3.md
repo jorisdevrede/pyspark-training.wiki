@@ -30,7 +30,7 @@ movies_df = movies_df.withColumn("Release Year", F.col("Release Year").cast('int
 
 6. 
 ```
-movies_df.filter((F.col("Origin") == "Bollywood") & (F.col("Release Year") > 1999)).count()
+movies_df.filter((F.col("Origin") == "Bollywood") & (F.col("Release Year") > 1970)).count()
 ```
 <br/>
 
