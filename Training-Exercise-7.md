@@ -1,11 +1,11 @@
-# UDF
-In this exercise you are going to play with complex types. The `Genre` column is a complex type and you will need to reformat it to count the number of genres in the dataset.
+# User Defined Function (UDF)
+Sometimes the standard functions of Spark cannot provide you with what you need to transform your data. That is when User Defined Function can help out. In the last exercise the genres were being a bit of a pain to count, so in this exercise you are going to group the genres the way that you want using a UDF. 
 
 <br/>
 
-1. Step one.
+1. Create a grouping function.
 
-   Description of step one.
+   Create a Python function that takes a genre string as its input and returns one of these six main genres as output: `action`, `comedy`, `drama`, `other`.
 
    **HINT**
 
