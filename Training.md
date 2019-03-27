@@ -39,6 +39,7 @@ Alternatively you can [run PySpark shell inside a prepared virtual](https://gith
 ## &nbsp;&nbsp;[Exercise 4](https://github.com/jorisdevrede/pyspark-training/wiki/Training-Exercise-4)
 ## &nbsp;&nbsp;[Exercise 5](https://github.com/jorisdevrede/pyspark-training/wiki/Training-Exercise-5)
 ## &nbsp;&nbsp;[Exercise 6](https://github.com/jorisdevrede/pyspark-training/wiki/Training-Exercise-6)
+## &nbsp;&nbsp;[Exercise 7](https://github.com/jorisdevrede/pyspark-training/wiki/Training-Exercise-7)
 
 
  
