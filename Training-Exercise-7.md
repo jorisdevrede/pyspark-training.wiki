@@ -5,9 +5,9 @@ Sometimes the standard functions of Spark cannot provide you with what you need 
 
 1. Create a grouping function.
 
-   Create a Python function that takes a genre string as its input and returns one of these six main genres as output: `action`, `comedy`, `drama`, `other`.
+   Create a Python function that takes a genre string as its input and returns one of these six main genres as output: `action`, `biography`, `comedy`, `drama`, `thriller`, `other`.
 
-   **HINT**
+   **HINT** Don't overthink the function logic. A simple `if elif` will do just fine.
 
 <br/>
 
