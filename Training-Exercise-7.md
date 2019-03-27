@@ -19,7 +19,7 @@ Sometimes the standard functions of Spark cannot provide you with what you need 
 
 3. Run the function as a UDF.
 
-   When you are happy with your function you can go ahead and define your function as a [UDF](https://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.functions.udf) with the correct Spark datatype as the return type. Use the UDF to add a new column named `grouped_genre`.
+   When you are happy with your function you can go ahead and define your function as a [UDF](https://spark.apache.org/docs/latest/api/python/pyspark.sql.html#pyspark.sql.functions.udf) with the correct Spark datatype as the return type. Use the UDF to add a new column named `grouped_genre` and count the movies per grouped genre.
 
 <br/>
 
