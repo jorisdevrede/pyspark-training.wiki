@@ -34,4 +34,20 @@
    df2 = df.withColumn("grouped_genre", g_genre(F.col("Genre")))
    df2.groupby("grouped_genre").count().show()
    ```
+   Result:
+   ```
+   +-------------+-----+ 
+   |grouped_genre|count| 
+   +-------------+-----+ 
+   | biography   |  188| 
+   | action      | 1828| 
+   | other       |15542| 
+   | drama       | 8676| 
+   | thriller    | 1386| 
+   | comedy      | 7266| 
+   +-------------+-----+
+   ```
+
+<br/>
+
 
