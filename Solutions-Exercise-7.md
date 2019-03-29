@@ -35,6 +35,7 @@
    df2.groupby("grouped_genre").count().show()
    ```
    Result:
+
    ```
 +-------------+-----+ 
 |grouped_genre|count| 
