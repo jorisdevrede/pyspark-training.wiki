@@ -20,5 +20,9 @@ remakes_df = remakes_df.join(movies_df.select(F.col("Release Year"), F.col("Titl
 ```
 remakes_df.groupBy(F.col("Title")).min("Release Year").show()
 ```
+or 
+```
+remakes_df.groupBy(F.col("Title")).agg(F.min("Release Year").alias("First Release")).show()
+```
 
 
