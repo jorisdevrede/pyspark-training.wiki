@@ -36,16 +36,16 @@
    ```
    Result:
    ```
-   +-------------+-----+ 
-   |grouped_genre|count| 
-   +-------------+-----+ 
-   | biography   |  188| 
-   | action      | 1828| 
-   | other       |15542| 
-   | drama       | 8676| 
-   | thriller    | 1386| 
-   | comedy      | 7266| 
-   +-------------+-----+
++-------------+-----+ 
+|grouped_genre|count| 
++-------------+-----+ 
+| biography   | 297 | 
+| action      | 2450| 
+| other       |15542| 
+| drama       | 8245| 
+| thriller    | 1386| 
+| comedy      | 6966| 
++-------------+-----+
    ```
 
 <br/>
