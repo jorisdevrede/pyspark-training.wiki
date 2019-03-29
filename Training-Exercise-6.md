@@ -13,7 +13,7 @@ In this exercise you are going to play with complex types. The `Genre` column is
 
 2. Convert the Genre column to a list.
 
-   The Genre column contains a single string with commas in it `"genre_1, genre_2"`. You will first need to split this into separate entries, creating a list of genres `["genre_1", "genre_2"]` per row. Convert the Genre column into a new DataFrame named `genres_df`.
+   The Genre column contains a single string with commas in it `"genre_1, genre_2"`. You will first need to split this into separate entries, creating a list of genres `["genre_1", "genre_2"]` per row. Convert the Genre column from a string to a list of strings in a new DataFrame named `genres_df`.
 
    **HINT** The `pyspark.sql.functions` package has just the function to accomplish this.
 
