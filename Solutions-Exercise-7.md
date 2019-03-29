@@ -37,16 +37,16 @@
    Result:
 
 
-+-------------+-----+ 
-|grouped_genre|count| 
-+-------------+-----+ 
-| biography   | 297 | 
-| action      | 2450| 
-| other       |15542| 
-| drama       | 8245| 
-| thriller    | 1386| 
-| comedy      | 6966| 
-+-------------+-----+
++-------------+-----+ <br/>
+|grouped_genre|count| <br/>
++-------------+-----+ <br/>
+| biography   | 297 | <br/>
+| action      | 2450| <br/>
+| other       |15542| <br/>
+| drama       | 8245| <br/>
+| thriller    | 1386| <br/>
+| comedy      | 6966| <br/>
++-------------+-----+ <br/>
 
 <br/>
 
