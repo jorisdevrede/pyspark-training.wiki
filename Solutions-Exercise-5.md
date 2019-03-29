@@ -6,7 +6,7 @@ remakes_df = movies_df.groupBy("Title").count()
 
 2.
 ```
-remakes_df = remakes_df.filter(F.col("Title") > 1).select("Title")
+remakes_df = remakes_df.filter(F.col("count") > 1).select("Title")
 ```
 <br/>
 
